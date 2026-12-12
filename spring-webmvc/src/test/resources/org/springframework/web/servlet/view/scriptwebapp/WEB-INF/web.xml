@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CVE-2026-22737 test fixture: must not be resolvable as a script template -->
+<web-app/>
